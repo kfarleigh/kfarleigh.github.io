@@ -3,7 +3,7 @@ title: "About"
 permalink: /about/
 ---
 ## Keaka Farleigh, Ph.D. 
-### Computational Scientist [CV](https://kfarleigh.github.io/CV/KFarleigh_CV_9-20-2026.pdf)
+### Computational Scientist [CV](https://kfarleigh.github.io/CV/KFarleigh_CV_12-3-2026.pdf)
 [Advanced Research Computing](https://arc.vt.edu/), Virginia Tech
 
 ### Education
